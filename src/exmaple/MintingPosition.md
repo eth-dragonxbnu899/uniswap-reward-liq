@@ -1,4 +1,17 @@
-# Uniswap v4 Liquidity Position Minting (V4 SDK Guide)
+---
+id: position-data
+title: Liquidity Positions
+---
+
+## Introduction
+
+This guide will introduce us to liquidity positions in Uniswap v4 and present the v4-sdk classes and Contracts used to interact with the protocol.
+
+For this guide, the following Uniswap packages are used:
+
+- [`@uniswap/v4-sdk`](https://www.npmjs.com/package/@uniswap/v4-sdk)
+- [`@uniswap/sdk-core`](https://www.npmjs.com/package/@uniswap/sdk-core)
+- [`@uniswap/v4-periphery`](https://www.npmjs.com/package/@uniswap/v4-periphery)
 
 ## Overview of Uniswap v4 Position Minting
 

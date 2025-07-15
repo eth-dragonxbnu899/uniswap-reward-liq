@@ -1,6 +1,5 @@
 import { Address, zeroAddress } from 'viem';
 import { mintV4Position, TokenInfo } from './mintPositon';
-import { get } from 'http';
 import { getWalletAccount } from '../utils/client';
 
 export const chainId = 130; // chain ID: Unichain
